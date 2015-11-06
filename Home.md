@@ -10,7 +10,7 @@
 
 <p>At the moment no support will be provided outside these platforms. YT+ supports only YouTube's HTML5 player, some features will not work when using YouTube's flash player.</p>
 
-<p><strong><a href="https://github.com/Dekryptor/YTubePlus/wiki/Download">Download</a> | <a href="https://github.com/Dekryptor/YTubePlus/wiki/Features">Features</a> | <a href="https://github.com/Dekryptor/YTubePlus/wiki/Report-a-problem">Report a problem</a> |
+<p><strong>| <a href="https://github.com/Dekryptor/YTubePlus/wiki/Download">Download</a> | <a href="https://github.com/Dekryptor/YTubePlus/wiki/Features">Features</a> | <a href="https://github.com/Dekryptor/YTubePlus/wiki/Report-a-problem">Report a problem</a> |
 <hr>
 
 <p>Thank you to the people that have contributed to the translations:  </p>

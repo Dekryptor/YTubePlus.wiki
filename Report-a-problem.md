@@ -1,5 +1,5 @@
 <div class="markdown-body">
-      <h1>
+<h1>
 <a id="user-content-instructions-for-reporting-a-problem" class="anchor" href="#instructions-for-reporting-a-problem" aria-hidden="true"><span class="octicon octicon-link"></span></a>Instructions for reporting a problem</h1>
 
 <p>Before reporting please follow the troubleshooting guide first, it contains steps that will help you solving most of the problems that might not be related or directly related to the software.</p>

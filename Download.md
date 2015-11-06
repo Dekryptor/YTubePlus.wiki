@@ -1,5 +1,4 @@
-<div class="markdown-body">
-      <h2>
+<h2>
 <a id="user-content-firefox" class="anchor" href="#firefox" aria-hidden="true"><span class="octicon octicon-link"></span></a>Firefox</h2>
 
 <h5>
@@ -30,5 +29,3 @@
 <h5>
 <a id="user-content-openuserjs" class="anchor" href="#openuserjs" aria-hidden="true"><span class="octicon octicon-link"></span></a><a href="https://openuserjs.org/scripts/ParticleCore/YouTube_+">OpenUserJS</a>
 </h5>
-
-    </div>

@@ -3,7 +3,7 @@
 <a id="user-content-firefox" class="anchor" href="#firefox" aria-hidden="true"><span class="octicon octicon-link"></span></a>Firefox</h2>
 
 <h5>
-<a id="user-content-add-on" class="anchor" href="#add-on" aria-hidden="true"><span class="octicon octicon-link"></span></a><a href="https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi">Add-on</a>
+<a id="user-content-add-on" class="anchor" href="#add-on" aria-hidden="true"><span class="octicon octicon-link"></span></a><a href="https://github.com/Dekryptor/YTubePlus/raw/master/dist/YouTubePlus.xpi">Add-on</a>
 </h5>
 
 <h5>
@@ -20,7 +20,7 @@
 <a id="user-content-userscript" class="anchor" href="#userscript" aria-hidden="true"><span class="octicon octicon-link"></span></a>Userscript</h2>
 
 <h5>
-<a id="user-content-github" class="anchor" href="#github" aria-hidden="true"><span class="octicon octicon-link"></span></a><a href="https://github.com/ParticleCore/Particle/raw/master/src/Userscript/YouTubePlus.user.js">GitHub</a>
+<a id="user-content-github" class="anchor" href="#github" aria-hidden="true"><span class="octicon octicon-link"></span></a><a href="https://github.com/Dekryptor/YTubePlus/raw/master/src/Userscript/YouTubePlus.user.js">GitHub</a>
 </h5>
 
 <h5>

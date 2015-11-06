@@ -1,0 +1,122 @@
+<div class="markdown-body">
+      <h1>
+<a id="user-content-instructions-for-reporting-a-problem" class="anchor" href="#instructions-for-reporting-a-problem" aria-hidden="true"><span class="octicon octicon-link"></span></a>Instructions for reporting a problem</h1>
+
+<p>Before reporting please follow the troubleshooting guide first, it contains steps that will help you solving most of the problems that might not be related or directly related to the software.</p>
+
+<p>The word "software" includes the add-on, extension and userscript versions.</p>
+
+<h2>
+<a id="user-content-troubleshooting" class="anchor" href="#troubleshooting" aria-hidden="true"><span class="octicon octicon-link"></span></a>Troubleshooting</h2>
+
+<ul>
+<li>
+<p>Make sure you are not using the Flash player. Right click on your player and see if it lists "About Adobe Flash Player ..."</p>
+
+<ul>
+<li>The software works with the Flash player, but many features do not simply because they are not compatible or possible to work with the limitations imposed by this player type. The only solutions are to use the HTML5 player by visiting this link and activating it: <a href="https://www.youtube.com/html5">https://www.youtube.com/html5</a> or to use the Flash player without using the incompatible features</li>
+</ul>
+</li>
+<li>
+<p>Disable the software and restart the browser.</p>
+
+<ul>
+<li>If the problem still persists then it is not related to the software. It might be caused by another software, browser setting or by the website itself</li>
+<li>If the problem doesn't persist move to the next step</li>
+</ul>
+</li>
+<li>
+<p>Disable all other software you might have running in your browser and restart the browser.</p>
+
+<ul>
+<li>If the problem doesn't persist then it might not be related to the software, it is most likely being caused by a conflicting software. Enable each one individually until the issue returns, then proceed to the posting section</li>
+<li>If the problem still persists move to the next step</li>
+</ul>
+</li>
+<li>
+<p>Check if your browser or software has a new update version, if it does then update them.</p>
+
+<ul>
+<li>If the problem still persists move to the next step</li>
+</ul>
+</li>
+<li>
+<p>Reset the software settings to their default.</p>
+
+<ul>
+<li>If the problem still persists move to the next step</li>
+</ul>
+</li>
+<li>
+<p>Create a new browser profile and install only YouTube+, see if the problem still persists. New profile instructions: <a href="https://support.google.com/chrome/answer/142059">Chrome</a> | <a href="https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles#w_starting-the-profile-manager">Firefox</a></p>
+
+<ul>
+<li>If the problem doesn't persist then it was a browser setting that was causing the issue</li>
+<li>If the problem still persists move to the posting section</li>
+</ul>
+</li>
+</ul>
+
+<h2>
+<a id="user-content-posting-a-new-issue" class="anchor" href="#posting-a-new-issue" aria-hidden="true"><span class="octicon octicon-link"></span></a>Posting a new issue</h2>
+
+<ul>
+<li>
+<p>Before posting a new issue make sure that your issue doesn't already exist, use the search box for this purpose.</p>
+
+<ul>
+<li>Remember to search in the <a href="https://github.com/ParticleCore/Particle/issues?q=is%3Aissue+is%3Aclosed">closed issues section</a> as well, your issue might already have been addressed and fixed.</li>
+</ul>
+</li>
+<li><p>Issues must be in English only, no other language will be accepted.</p></li>
+<li>
+<p>To post your issue you must use the following template, filled in accordingly following the instructions mentioned on the next step:</p>
+
+<pre><code>Browser Name: 
+
+Browser Version: 
+
+Operating System: 
+
+Software Type: 
+
+Software Version: 
+
+Userscript Manager: 
+
+Userscript Version: 
+
+Problem Description: 
+
+Steps to reproduce: 
+
+Additional details: 
+</code></pre>
+</li>
+<li>
+<p>The following explains the information you will have to fill in the above blank template</p>
+
+<pre><code>Browser Name: (The browser you are using; Firefox or Chrome)
+
+Browser Version: (The browser version; 38.0.0 or 42.0.2311.135 m)
+
+Operating System: (The OS you are using; Windows 7, Linux, OSX)
+
+Software Type: (The type of software you are using; Add-on, Extension or Userscript)
+
+Software Version: (The version of the software you are using; 0.0.1, 0.2.5, etc.)
+
+Userscript Manager: (Remove this line if you are not using the userscript version)(The type of manager you are using; Greasemonkey or Tampermonkey)
+
+Userscript Version: (Remove this line if you are not using the userscript version)(The manager version you are using; 3.2beta1, 3.10.84)
+
+Problem Description: (Try to be as precise as possible, include screenshot(s) or video(s) if the problem can be visualized)
+
+Steps to reproduce: (Try to be as precise as possible, include example pages if applicable)
+
+Additional details: (Optional)(Any other information that you might find useful)
+</code></pre>
+</li>
+</ul>
+
+    </div>
